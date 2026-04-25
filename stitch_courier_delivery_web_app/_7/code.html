@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Courier Profile &amp; Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#0b0f10",
+                        "primary-container": "#ff7a2f",
+                        "on-tertiary-container": "#523700",
+                        "primary": "#9c3f00",
+                        "on-primary-container": "#401500",
+                        "on-tertiary": "#fff1df",
+                        "surface-container-high": "#dfe3e6",
+                        "primary-fixed": "#ff7a2f",
+                        "tertiary-dim": "#6b4900",
+                        "on-surface-variant": "#595c5e",
+                        "error-dim": "#b92902",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#eef1f3",
+                        "outline-variant": "#abadaf",
+                        "surface-bright": "#f5f7f9",
+                        "error": "#b02500",
+                        "on-secondary-fixed-variant": "#535b71",
+                        "on-tertiary-fixed-variant": "#5e4000",
+                        "surface-dim": "#d0d5d8",
+                        "on-secondary": "#f0f2ff",
+                        "on-surface": "#2c2f31",
+                        "on-primary-fixed": "#000000",
+                        "on-secondary-fixed": "#373f54",
+                        "surface-container": "#e5e9eb",
+                        "surface-tint": "#9c3f00",
+                        "surface": "#f5f7f9",
+                        "on-error": "#ffefec",
+                        "on-tertiary-fixed": "#372400",
+                        "primary-dim": "#893600",
+                        "surface-variant": "#d9dde0",
+                        "tertiary-fixed-dim": "#eba60f",
+                        "tertiary-container": "#fbb423",
+                        "on-background": "#2c2f31",
+                        "inverse-primary": "#fe6b00",
+                        "secondary-fixed": "#dae2fd",
+                        "secondary-container": "#dae2fd",
+                        "secondary-dim": "#484f65",
+                        "tertiary": "#7a5400",
+                        "error-container": "#f95630",
+                        "on-error-container": "#520c00",
+                        "secondary": "#535b71",
+                        "surface-container-highest": "#d9dde0",
+                        "on-primary-fixed-variant": "#4f1c00",
+                        "inverse-on-surface": "#9a9d9f",
+                        "background": "#f5f7f9",
+                        "on-secondary-container": "#4a5167",
+                        "outline": "#747779",
+                        "secondary-fixed-dim": "#ccd4ee",
+                        "tertiary-fixed": "#fbb423",
+                        "primary-fixed-dim": "#f66700",
+                        "on-primary": "#fff0ea"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.surface'); color: theme('colors.on-surface'); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body antialiased min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 full-width bg-slate-50 dark:bg-slate-950 flex justify-between items-center w-full px-6 py-4 z-50">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high">
+<img alt="Courier user profile photo" class="w-full h-full object-cover" data-alt="close up portrait of a young professional male courier with a warm smile, wearing a dark jacket, clear daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHU_fh58MOl_XeFRr1Q1n8VFHoNUd6LWmsy5TQNFYUBa3Y1o-c912YGE1wGCJwa5j5N5LgY_IwEEPoexa0Snh9geAhW95ODOK05g7COMoXfDg-7QVZhFWtWlBdd4nH1kEQ8k6kMcPVjeo8s5zTEI_m0sdGOq2j6tnQgbIunEC8nw-k8WLaWV043FZCiy03u84od469GL2OpTiiNl2ey-Ud8iq3zsceFc5Gx3TQZRCzobQ-PK3mdyicza7s_3w2QSXATYq6j7RpYAI"/>
+</div>
+<h1 class="font-['Manrope'] font-bold text-xl tracking-tight text-slate-900 dark:text-white tracking-tighter text-2xl font-black">Velocity</h1>
+<button class="text-slate-400 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-orange-600 dark:text-orange-500">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-32 px-6 flex flex-col gap-8">
+<!-- Profile Identity (Editorial Anchor) -->
+<section class="flex flex-col items-center gap-4 text-center">
+<div class="relative w-32 h-32 rounded-full p-1 bg-gradient-to-tr from-primary to-primary-container shadow-[0_20px_40px_-12px_rgba(156,63,0,0.3)]">
+<img alt="Profile Photo" class="w-full h-full rounded-full object-cover border-4 border-surface" data-alt="close up portrait of a young professional male courier with a warm smile, wearing a dark jacket, clear daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADFC6IxDYV0B8Iyhs4LGI6Hn_UnIWt-rjU2TjOT0nluB7C6HMywwKs5_i2gKYYHDLrKKOESNRp74f7AllKtA2HMQ0Mz2hiJgJBNmg84CXuu-78eB928lpm6mb2UmzDm-IkjMEuq6PvBx3_Ip36g8vvQ-YaxanFWiRydQAa0eAaD-acL-GJmGtmHWB0XVlzBuJ--vUm8mn32yAFpc9hnv879Vp5NFZTxGMzqTVwHLL8WBApEfq02IeaDff7HcQt8M7ZYB13MCh17c8"/>
+<div class="absolute bottom-0 right-0 bg-surface-container-highest rounded-full p-2 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div>
+<h2 class="font-headline text-3xl font-extrabold tracking-tight text-on-surface">Alex Mercer</h2>
+<p class="font-label text-sm font-semibold tracking-widest uppercase text-tertiary mt-1">4.95 Courier Rating</p>
+</div>
+</section>
+<!-- Kinetic Bento Grid -->
+<section class="grid grid-cols-2 gap-4">
+<!-- Vehicle Container (Tonal Layering) -->
+<div class="bg-surface-container-low rounded-xl p-5 flex flex-col gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">two_wheeler</span>
+</div>
+<div>
+<p class="font-label text-xs uppercase tracking-wider text-on-surface-variant mb-1">Vehicle</p>
+<p class="font-headline font-bold text-lg leading-tight">Cargo E-Bike</p>
+<p class="font-label text-sm text-outline font-medium tracking-widest mt-1">AX-9021</p>
+</div>
+</div>
+<!-- Payout Container -->
+<div class="bg-surface-container-low rounded-xl p-5 flex flex-col gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">account_balance</span>
+</div>
+<div>
+<p class="font-label text-xs uppercase tracking-wider text-on-surface-variant mb-1">Payout</p>
+<p class="font-headline font-bold text-lg leading-tight">Chase Bank</p>
+<p class="font-label text-sm text-outline font-medium tracking-widest mt-1">**** 4412</p>
+</div>
+</div>
+</section>
+<!-- Preferences Section (Nesting Principle) -->
+<section class="bg-surface-container-low rounded-xl p-2 flex flex-col gap-2">
+<h3 class="font-headline text-sm font-bold text-on-surface-variant px-4 pt-3 pb-1">Preferences</h3>
+<div class="bg-surface-container-lowest rounded-lg p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">location_on</span>
+<span class="font-body font-medium text-on-surface">Location Tracking</span>
+</div>
+<div class="w-12 h-6 bg-primary rounded-full relative">
+<div class="absolute right-1 top-1 w-4 h-4 bg-surface rounded-full"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">volume_up</span>
+<span class="font-body font-medium text-on-surface">Push Notifications</span>
+</div>
+<div class="w-12 h-6 bg-primary rounded-full relative">
+<div class="absolute right-1 top-1 w-4 h-4 bg-surface rounded-full"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">dark_mode</span>
+<span class="font-body font-medium text-on-surface">Dark Mode</span>
+</div>
+<div class="w-12 h-6 bg-surface-variant rounded-full relative">
+<div class="absolute left-1 top-1 w-4 h-4 bg-on-surface-variant rounded-full"></div>
+</div>
+</div>
+</section>
+<!-- Actions -->
+<section class="mt-4">
+<button class="w-full py-4 rounded-xl font-headline font-bold text-primary hover:bg-surface-container-high transition-colors text-center text-title-sm">
+                Sign Out
+            </button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-lg rounded-t-[2rem] z-50 shadow-[0_-8px_40px_-12px_rgba(0,0,0,0.1)] md:hidden">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined mb-1">dashboard</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined mb-1">package_2</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined mb-1">local_shipping</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Track</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-orange-100/50 dark:bg-orange-900/30 text-orange-700 dark:text-orange-400 rounded-2xl px-4 py-2 scale-90 duration-200 ease-in-out text-orange-600 font-black" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+</body></html>

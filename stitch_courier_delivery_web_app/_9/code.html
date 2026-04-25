@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Courier - Join the Fleet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#eba60f",
+                        "on-tertiary": "#fff1df",
+                        "surface-container-high": "#dfe3e6",
+                        "on-secondary-fixed": "#373f54",
+                        "primary-container": "#ff7a2f",
+                        "on-secondary-container": "#4a5167",
+                        "surface-container-low": "#eef1f3",
+                        "on-primary-fixed-variant": "#4f1c00",
+                        "inverse-primary": "#fe6b00",
+                        "tertiary-fixed": "#fbb423",
+                        "tertiary-container": "#fbb423",
+                        "on-primary-fixed": "#000000",
+                        "inverse-surface": "#0b0f10",
+                        "on-surface-variant": "#595c5e",
+                        "background": "#f5f7f9",
+                        "error-dim": "#b92902",
+                        "on-tertiary-fixed": "#372400",
+                        "error-container": "#f95630",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9dde0",
+                        "on-secondary": "#f0f2ff",
+                        "surface-container-highest": "#d9dde0",
+                        "error": "#b02500",
+                        "on-tertiary-container": "#523700",
+                        "outline": "#747779",
+                        "on-background": "#2c2f31",
+                        "tertiary-dim": "#6b4900",
+                        "secondary-container": "#dae2fd",
+                        "on-error": "#ffefec",
+                        "primary-dim": "#893600",
+                        "primary": "#9c3f00",
+                        "secondary-fixed": "#dae2fd",
+                        "secondary-dim": "#484f65",
+                        "on-primary-container": "#401500",
+                        "primary-fixed": "#ff7a2f",
+                        "on-surface": "#2c2f31",
+                        "on-error-container": "#520c00",
+                        "surface-tint": "#9c3f00",
+                        "inverse-on-surface": "#9a9d9f",
+                        "surface-container": "#e5e9eb",
+                        "primary-fixed-dim": "#f66700",
+                        "on-tertiary-fixed-variant": "#5e4000",
+                        "on-secondary-fixed-variant": "#535b71",
+                        "secondary": "#535b71",
+                        "surface-bright": "#f5f7f9",
+                        "secondary-fixed-dim": "#ccd4ee",
+                        "outline-variant": "#abadaf",
+                        "surface": "#f5f7f9",
+                        "tertiary": "#7a5400",
+                        "on-primary": "#fff0ea",
+                        "surface-dim": "#d0d5d8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.surface'); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar (From JSON) -->
+<nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 h-16 bg-[#f5f7f9]/80 backdrop-blur-xl shadow-[0_40px_60px_-15px_rgba(44,47,49,0.06)]">
+<button class="hover:bg-slate-100/50 transition-colors active:scale-95 duration-200 ease-out p-2 -ml-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="font-headline font-black tracking-tighter text-[#FF6B00] uppercase text-xl">COURIER</div>
+<div class="w-10"></div> <!-- Spacer for absolute centering -->
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 pt-24 pb-12 flex flex-col">
+<!-- Hero Title -->
+<header class="px-6 mb-12">
+<h1 class="font-headline text-[3rem] leading-[1.05] font-extrabold tracking-tighter text-on-surface mb-3">Join the<br/>Fleet</h1>
+<p class="font-body text-sm font-medium text-on-surface-variant max-w-[280px]">Turn miles into money. Create your courier profile to get started.</p>
+</header>
+<!-- Form Sections -->
+<div class="px-6 flex flex-col gap-12">
+<!-- Section 1: Personal Information -->
+<section class="flex flex-col gap-6">
+<h2 class="font-body text-xs font-bold tracking-widest text-on-surface-variant uppercase">Personal Information</h2>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="font-body text-[0.8125rem] font-semibold text-on-surface ml-1" for="name">Full Legal Name</label>
+<input class="w-full bg-surface-container-low rounded-xl border-0 py-3.5 px-4 text-on-surface font-body text-base focus:bg-surface-container-highest focus:ring-0 transition-colors placeholder:text-on-surface-variant/60" id="name" placeholder="First and Last Name" type="text"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-body text-[0.8125rem] font-semibold text-on-surface ml-1" for="email">Email Address</label>
+<input class="w-full bg-surface-container-low rounded-xl border-0 py-3.5 px-4 text-on-surface font-body text-base focus:bg-surface-container-highest focus:ring-0 transition-colors placeholder:text-on-surface-variant/60" id="email" placeholder="name@domain.com" type="email"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-body text-[0.8125rem] font-semibold text-on-surface ml-1" for="phone">Mobile Number</label>
+<input class="w-full bg-surface-container-low rounded-xl border-0 py-3.5 px-4 text-on-surface font-body text-base focus:bg-surface-container-highest focus:ring-0 transition-colors placeholder:text-on-surface-variant/60" id="phone" placeholder="+1 (000) 000-0000" type="tel"/>
+</div>
+</div>
+</section>
+<!-- Section 2: Logistics Details -->
+<section class="flex flex-col gap-6">
+<h2 class="font-body text-xs font-bold tracking-widest text-on-surface-variant uppercase">Logistics Details</h2>
+<div class="flex flex-col gap-3">
+<label class="font-body text-[0.8125rem] font-semibold text-on-surface ml-1">Primary Vehicle Type</label>
+<div class="grid grid-cols-2 gap-3">
+<!-- Option: Bicycle (Active State Example) -->
+<button class="bg-surface-container-highest rounded-xl p-5 flex flex-col items-start gap-4 transition-all text-left" type="button">
+<span class="material-symbols-outlined text-primary text-[2rem]" data-icon="pedal_bike" style="font-variation-settings: 'FILL' 1;">pedal_bike</span>
+<span class="font-headline text-sm font-bold text-on-surface tracking-tight">Bicycle</span>
+</button>
+<!-- Option: Motorcycle -->
+<button class="bg-surface-container-low hover:bg-surface-container-high rounded-xl p-5 flex flex-col items-start gap-4 transition-all text-left" type="button">
+<span class="material-symbols-outlined text-on-surface-variant text-[2rem]" data-icon="two_wheeler">two_wheeler</span>
+<span class="font-headline text-sm font-semibold text-on-surface-variant tracking-tight">Motorcycle</span>
+</button>
+<!-- Option: Car -->
+<button class="bg-surface-container-low hover:bg-surface-container-high rounded-xl p-5 flex flex-col items-start gap-4 transition-all text-left" type="button">
+<span class="material-symbols-outlined text-on-surface-variant text-[2rem]" data-icon="directions_car">directions_car</span>
+<span class="font-headline text-sm font-semibold text-on-surface-variant tracking-tight">Car</span>
+</button>
+<!-- Option: Van -->
+<button class="bg-surface-container-low hover:bg-surface-container-high rounded-xl p-5 flex flex-col items-start gap-4 transition-all text-left" type="button">
+<span class="material-symbols-outlined text-on-surface-variant text-[2rem]" data-icon="local_shipping">local_shipping</span>
+<span class="font-headline text-sm font-semibold text-on-surface-variant tracking-tight">Cargo Van</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Section 3: Security -->
+<section class="flex flex-col gap-6">
+<h2 class="font-body text-xs font-bold tracking-widest text-on-surface-variant uppercase">Security</h2>
+<div class="flex flex-col gap-1.5">
+<label class="font-body text-[0.8125rem] font-semibold text-on-surface ml-1" for="password">Secure Password</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low rounded-xl border-0 py-3.5 pl-4 pr-12 text-on-surface font-body text-base focus:bg-surface-container-highest focus:ring-0 transition-colors placeholder:text-on-surface-variant/60" id="password" placeholder="Min. 8 characters" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-on-surface transition-colors flex items-center" type="button">
+<span class="material-symbols-outlined text-[1.25rem]" data-icon="visibility_off">visibility_off</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Submit Area -->
+<div class="mt-4 flex flex-col items-center">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline text-base font-bold rounded-full py-4.5 px-8 shadow-[0_20px_40px_-10px_rgba(156,63,0,0.25)] active:scale-[0.98] transition-transform duration-200 ease-out flex justify-center items-center gap-2" type="button">
+                    Submit Application
+                    <span class="material-symbols-outlined text-xl" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<p class="font-body text-[0.75rem] text-on-surface-variant text-center mt-8 max-w-[260px] leading-relaxed">
+                    By submitting, you agree to Courier's <br/>
+<a class="text-primary font-semibold hover:underline underline-offset-2" href="#">Terms of Service</a> and 
+                    <a class="text-primary font-semibold hover:underline underline-offset-2" href="#">Privacy Policy</a>.
+                </p>
+</div>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Verification</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-surface": "#0b0f10",
+                        "on-surface-variant": "#595c5e",
+                        "background": "#f5f7f9",
+                        "error-dim": "#b92902",
+                        "on-tertiary-fixed": "#372400",
+                        "error-container": "#f95630",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9dde0",
+                        "on-secondary": "#f0f2ff",
+                        "surface-container-highest": "#d9dde0",
+                        "error": "#b02500",
+                        "on-tertiary-container": "#523700",
+                        "outline": "#747779",
+                        "on-background": "#2c2f31",
+                        "tertiary-dim": "#6b4900",
+                        "secondary-container": "#dae2fd",
+                        "on-error": "#ffefec",
+                        "primary-dim": "#893600",
+                        "primary": "#9c3f00",
+                        "tertiary-fixed-dim": "#eba60f",
+                        "on-tertiary": "#fff1df",
+                        "surface-container-high": "#dfe3e6",
+                        "on-secondary-fixed": "#373f54",
+                        "primary-container": "#ff7a2f",
+                        "on-secondary-container": "#4a5167",
+                        "surface-container-low": "#eef1f3",
+                        "on-primary-fixed-variant": "#4f1c00",
+                        "inverse-primary": "#fe6b00",
+                        "tertiary-fixed": "#fbb423",
+                        "tertiary-container": "#fbb423",
+                        "on-primary-fixed": "#000000",
+                        "secondary-fixed-dim": "#ccd4ee",
+                        "outline-variant": "#abadaf",
+                        "surface": "#f5f7f9",
+                        "tertiary": "#7a5400",
+                        "on-primary": "#fff0ea",
+                        "surface-dim": "#d0d5d8",
+                        "secondary-fixed": "#dae2fd",
+                        "secondary-dim": "#484f65",
+                        "on-primary-container": "#401500",
+                        "primary-fixed": "#ff7a2f",
+                        "on-surface": "#2c2f31",
+                        "on-error-container": "#520c00",
+                        "surface-tint": "#9c3f00",
+                        "inverse-on-surface": "#9a9d9f",
+                        "surface-container": "#e5e9eb",
+                        "primary-fixed-dim": "#f66700",
+                        "on-tertiary-fixed-variant": "#5e4000",
+                        "on-secondary-fixed-variant": "#535b71",
+                        "secondary": "#535b71",
+                        "surface-bright": "#f5f7f9"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        input[type="number"]::-webkit-inner-spin-button,
+        input[type="number"]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        input[type="number"] {
+            -moz-appearance: textfield;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex items-center justify-center p-6">
+<main class="w-full max-w-md bg-surface-container-lowest rounded-xl p-8 shadow-[0_40px_60px_rgba(44,47,49,0.06)] flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">
+                lock
+            </span>
+</div>
+<h1 class="font-headline font-bold text-3xl mb-2 text-on-surface">Verification</h1>
+<p class="font-body text-sm text-on-surface-variant mb-8 px-4">
+            Enter the 6-digit code sent to your phone/email to securely access your account.
+        </p>
+<form class="w-full flex flex-col items-center">
+<div class="flex gap-2 sm:gap-3 justify-center mb-8 w-full">
+<input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-headline font-bold bg-surface-container-low text-on-surface border-none rounded-lg focus:bg-surface-container-highest focus:ring-0 transition-colors" maxlength="1" placeholder="0" type="number"/>
+<input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-headline font-bold bg-surface-container-low text-on-surface border-none rounded-lg focus:bg-surface-container-highest focus:ring-0 transition-colors" maxlength="1" placeholder="0" type="number"/>
+<input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-headline font-bold bg-surface-container-low text-on-surface border-none rounded-lg focus:bg-surface-container-highest focus:ring-0 transition-colors" maxlength="1" placeholder="0" type="number"/>
+<input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-headline font-bold bg-surface-container-low text-on-surface border-none rounded-lg focus:bg-surface-container-highest focus:ring-0 transition-colors" maxlength="1" placeholder="0" type="number"/>
+<input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-headline font-bold bg-surface-container-low text-on-surface border-none rounded-lg focus:bg-surface-container-highest focus:ring-0 transition-colors" maxlength="1" placeholder="0" type="number"/>
+<input class="w-12 h-14 sm:w-14 sm:h-16 text-center text-2xl font-headline font-bold bg-surface-container-low text-on-surface border-none rounded-lg focus:bg-surface-container-highest focus:ring-0 transition-colors" maxlength="1" placeholder="0" type="number"/>
+</div>
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-white font-headline font-bold text-sm py-4 rounded-xl shadow-[0_10px_20px_rgba(156,63,0,0.15)] hover:shadow-[0_15px_30px_rgba(156,63,0,0.25)] transition-shadow" type="button">
+                Verify
+            </button>
+</form>
+<div class="mt-6 font-body text-sm text-on-surface-variant flex gap-1 items-center">
+<span>Didn't receive the code?</span>
+<button class="text-primary font-medium hover:text-primary-container transition-colors" type="button">
+                Resend code
+            </button>
+</div>
+</main>
+</body></html>

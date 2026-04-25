@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Velocity - Delivery History</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#0b0f10",
+                        "primary-container": "#ff7a2f",
+                        "on-tertiary-container": "#523700",
+                        "primary": "#9c3f00",
+                        "on-primary-container": "#401500",
+                        "on-tertiary": "#fff1df",
+                        "surface-container-high": "#dfe3e6",
+                        "primary-fixed": "#ff7a2f",
+                        "tertiary-dim": "#6b4900",
+                        "on-surface-variant": "#595c5e",
+                        "error-dim": "#b92902",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#eef1f3",
+                        "outline-variant": "#abadaf",
+                        "surface-bright": "#f5f7f9",
+                        "error": "#b02500",
+                        "on-secondary-fixed-variant": "#535b71",
+                        "on-tertiary-fixed-variant": "#5e4000",
+                        "surface-dim": "#d0d5d8",
+                        "on-secondary": "#f0f2ff",
+                        "on-surface": "#2c2f31",
+                        "on-primary-fixed": "#000000",
+                        "on-secondary-fixed": "#373f54",
+                        "surface-container": "#e5e9eb",
+                        "surface-tint": "#9c3f00",
+                        "surface": "#f5f7f9",
+                        "on-error": "#ffefec",
+                        "on-tertiary-fixed": "#372400",
+                        "primary-dim": "#893600",
+                        "surface-variant": "#d9dde0",
+                        "tertiary-fixed-dim": "#eba60f",
+                        "tertiary-container": "#fbb423",
+                        "on-background": "#2c2f31",
+                        "inverse-primary": "#fe6b00",
+                        "secondary-fixed": "#dae2fd",
+                        "secondary-container": "#dae2fd",
+                        "secondary-dim": "#484f65",
+                        "tertiary": "#7a5400",
+                        "error-container": "#f95630",
+                        "on-error-container": "#520c00",
+                        "secondary": "#535b71",
+                        "surface-container-highest": "#d9dde0",
+                        "on-primary-fixed-variant": "#4f1c00",
+                        "inverse-on-surface": "#9a9d9f",
+                        "background": "#f5f7f9",
+                        "on-secondary-container": "#4a5167",
+                        "outline": "#747779",
+                        "secondary-fixed-dim": "#ccd4ee",
+                        "tertiary-fixed": "#fbb423",
+                        "primary-fixed-dim": "#f66700",
+                        "on-primary": "#fff0ea"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f5f7f9; }
+        h1, h2, h3, h4, .font-headline { font-family: 'Manrope', sans-serif; }
+        .cloud-shadow { box-shadow: 0 12px 40px -12px rgba(44, 47, 49, 0.08); }
+        .gradient-text {
+            background: linear-gradient(135deg, #9c3f00, #ff7a2f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container">
+<div class="relative w-full max-w-md mx-auto min-h-screen bg-surface flex flex-col pb-[100px] shadow-2xl overflow-hidden">
+<!-- TopAppBar (From JSON) -->
+<header class="flex justify-between items-center w-full px-6 py-4 bg-slate-50 dark:bg-slate-950 sticky top-0 z-40">
+<div class="flex items-center gap-3">
+<img alt="Courier user profile photo" class="w-8 h-8 rounded-full object-cover" data-alt="close up portrait of a young male courier wearing a dark uniform, smiling subtly against a neutral light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn-xWjSRuLX-GATWgR676S9nMX8UJjVKFzTxArq2cCScTk_L1LC7-RgkKoiWeIYxrwHHb-avKpKc59higfdU73xVuLMpIbPi5BcBZDAz5rPMaAkJGlQSz0XniFSEtPpjYtPlbhmvfmhmD8GaE3O6ItZLEE16OYlzXHoHMWKensO8zDfKtjC31DlD0X52CM-BpiKxgrQuhV9LtXjSjJb475QxRC-qzhVCCCne1wOpC2-YI5v2GLSztcu4eJ7yohZway__ZL7anB7VY"/>
+</div>
+<h1 class="font-['Manrope'] font-bold text-xl tracking-tight text-slate-900 dark:text-white">Velocity</h1>
+<div class="flex items-center justify-center w-8 h-8">
+<span class="material-symbols-outlined text-slate-400">notifications</span>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-6 pt-4 flex flex-col gap-8">
+<!-- Page Header & Stats -->
+<section class="flex flex-col gap-2">
+<h2 class="font-headline font-extrabold text-3xl tracking-tight text-on-surface">History</h2>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-label text-sm uppercase tracking-widest text-on-surface-variant font-semibold">This Week</span>
+<span class="font-headline text-2xl font-bold gradient-text">$842.50</span>
+</div>
+</section>
+<!-- Search & Filters -->
+<section class="flex gap-3 items-center">
+<div class="flex-1 bg-surface-container-low rounded-xl px-4 py-3 flex items-center gap-3 transition-colors focus-within:bg-surface-container-highest">
+<span class="material-symbols-outlined text-on-surface-variant text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-sm font-body text-on-surface placeholder:text-outline p-0" placeholder="Search ID or location" type="text"/>
+</div>
+<button class="w-11 h-11 bg-surface-container-low rounded-xl flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-xl">tune</span>
+</button>
+</section>
+<!-- Delivery List (Kinetic Data Strips) -->
+<section class="flex flex-col gap-5">
+<!-- Data Strip 1: Completed -->
+<article class="bg-surface-container-lowest rounded-[1.25rem] p-5 cloud-shadow flex flex-col gap-4 relative overflow-hidden">
+<!-- Status Indicator Line (Abstract) -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-surface-container-high"></div>
+<div class="flex justify-between items-start pl-2">
+<div class="flex flex-col gap-1">
+<span class="font-label text-[10px] uppercase tracking-[0.05em] text-on-surface-variant font-bold">Today • 14:30</span>
+<span class="font-headline font-bold text-lg text-on-surface">#TRK-8921-A</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-headline font-extrabold text-xl text-primary">$24.00</span>
+</div>
+</div>
+<div class="flex items-center gap-4 pl-2 mt-2">
+<div class="flex flex-col gap-1 flex-1">
+<span class="font-body text-xs text-on-surface-variant">Pickup</span>
+<span class="font-body text-sm font-medium text-on-surface truncate">1400 1st Ave, Seattle</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-lg">arrow_right_alt</span>
+<div class="flex flex-col gap-1 flex-1 items-end text-right">
+<span class="font-body text-xs text-on-surface-variant">Dropoff</span>
+<span class="font-body text-sm font-medium text-on-surface truncate">920 4th Ave, Seattle</span>
+</div>
+</div>
+</article>
+<!-- Data Strip 2: Completed -->
+<article class="bg-surface-container-lowest rounded-[1.25rem] p-5 cloud-shadow flex flex-col gap-4 relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-surface-container-high"></div>
+<div class="flex justify-between items-start pl-2">
+<div class="flex flex-col gap-1">
+<span class="font-label text-[10px] uppercase tracking-[0.05em] text-on-surface-variant font-bold">Yesterday • 09:15</span>
+<span class="font-headline font-bold text-lg text-on-surface">#TRK-7734-B</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-headline font-extrabold text-xl text-primary">$38.50</span>
+</div>
+</div>
+<div class="flex items-center gap-4 pl-2 mt-2">
+<div class="flex flex-col gap-1 flex-1">
+<span class="font-body text-xs text-on-surface-variant">Pickup</span>
+<span class="font-body text-sm font-medium text-on-surface truncate">Bellevue Square</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-lg">arrow_right_alt</span>
+<div class="flex flex-col gap-1 flex-1 items-end text-right">
+<span class="font-body text-xs text-on-surface-variant">Dropoff</span>
+<span class="font-body text-sm font-medium text-on-surface truncate">Redmond Way</span>
+</div>
+</div>
+</article>
+<!-- Data Strip 3: Canceled -->
+<article class="bg-surface rounded-[1.25rem] p-5 border border-outline-variant/15 flex flex-col gap-4 relative overflow-hidden opacity-70">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-error"></div>
+<div class="flex justify-between items-start pl-2">
+<div class="flex flex-col gap-1">
+<span class="font-label text-[10px] uppercase tracking-[0.05em] text-error font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">cancel</span> Canceled
+                            </span>
+<span class="font-headline font-bold text-lg text-on-surface line-through decoration-outline-variant/50">#TRK-6621-X</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-headline font-bold text-lg text-on-surface-variant">$0.00</span>
+</div>
+</div>
+</article>
+</section>
+</main>
+<!-- BottomNavBar (From JSON) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-lg rounded-t-[2rem] z-50 shadow-[0_-8px_40px_-12px_rgba(0,0,0,0.1)] max-w-md mx-auto right-0">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">dashboard</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Dashboard</span>
+</a>
+<!-- Active Item: Orders -->
+<a class="flex flex-col items-center justify-center bg-orange-100/50 dark:bg-orange-900/30 text-orange-700 dark:text-orange-400 rounded-2xl px-4 py-2 hover:opacity-80 transition-opacity scale-90 duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined mb-1 text-orange-600" style="font-variation-settings: 'FILL' 1;">package_2</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest text-orange-600">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">local_shipping</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Track</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-2xl transition-all" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Courier - Mobile Verification</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#eba60f",
+                        "on-tertiary": "#fff1df",
+                        "surface-container-high": "#dfe3e6",
+                        "on-secondary-fixed": "#373f54",
+                        "primary-container": "#ff7a2f",
+                        "on-secondary-container": "#4a5167",
+                        "surface-container-low": "#eef1f3",
+                        "on-primary-fixed-variant": "#4f1c00",
+                        "inverse-primary": "#fe6b00",
+                        "tertiary-fixed": "#fbb423",
+                        "tertiary-container": "#fbb423",
+                        "on-primary-fixed": "#000000",
+                        "inverse-surface": "#0b0f10",
+                        "on-surface-variant": "#595c5e",
+                        "background": "#f5f7f9",
+                        "error-dim": "#b92902",
+                        "on-tertiary-fixed": "#372400",
+                        "error-container": "#f95630",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9dde0",
+                        "on-secondary": "#f0f2ff",
+                        "surface-container-highest": "#d9dde0",
+                        "error": "#b02500",
+                        "on-tertiary-container": "#523700",
+                        "outline": "#747779",
+                        "on-background": "#2c2f31",
+                        "tertiary-dim": "#6b4900",
+                        "secondary-container": "#dae2fd",
+                        "on-error": "#ffefec",
+                        "primary-dim": "#893600",
+                        "primary": "#9c3f00",
+                        "secondary-fixed": "#dae2fd",
+                        "secondary-dim": "#484f65",
+                        "on-primary-container": "#401500",
+                        "primary-fixed": "#ff7a2f",
+                        "on-surface": "#2c2f31",
+                        "on-error-container": "#520c00",
+                        "surface-tint": "#9c3f00",
+                        "inverse-on-surface": "#9a9d9f",
+                        "surface-container": "#e5e9eb",
+                        "primary-fixed-dim": "#f66700",
+                        "on-tertiary-fixed-variant": "#5e4000",
+                        "on-secondary-fixed-variant": "#535b71",
+                        "secondary": "#535b71",
+                        "surface-bright": "#f5f7f9",
+                        "secondary-fixed-dim": "#ccd4ee",
+                        "outline-variant": "#abadaf",
+                        "surface": "#f5f7f9",
+                        "tertiary": "#7a5400",
+                        "on-primary": "#fff0ea",
+                        "surface-dim": "#d0d5d8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background-color: rgba(245, 247, 249, 0.8);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .btn-gradient {
+            background: linear-gradient(to right, #9c3f00, #ff7a2f);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased min-h-screen flex flex-col items-center justify-center p-6 md:p-12 relative overflow-hidden">
+<!-- Ambient Background Elements -->
+<div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-primary-container/20 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-tertiary-fixed-dim/10 rounded-full blur-[120px] pointer-events-none"></div>
+<!-- Main Verification Container (Bento/Glassmorphic Style) -->
+<main class="w-full max-w-md relative z-10">
+<!-- Branding / Header -->
+<div class="flex justify-center mb-12">
+<h1 class="font-headline font-black tracking-tighter text-inverse-primary text-3xl uppercase">COURIER</h1>
+</div>
+<!-- Verification Card -->
+<div class="surface-container-low rounded-xl p-8 relative">
+<!-- Inner lift -->
+<div class="absolute inset-0 bg-surface-container-lowest/50 rounded-xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-8">
+<!-- Header Text -->
+<div class="text-center">
+<h2 class="font-headline font-bold text-3xl text-on-surface mb-3 tracking-tight">Verification</h2>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed max-w-[280px] mx-auto">
+                        Enter the 6-digit code we just sent to your registered email address.
+                    </p>
+</div>
+<!-- Code Input Area -->
+<form action="#" class="flex flex-col gap-8" method="POST">
+<!-- 6 Digit Boxes -->
+<div class="flex justify-between gap-2 md:gap-4">
+<!-- Input 1 -->
+<input aria-label="Digit 1" class="w-12 h-14 md:w-14 md:h-16 bg-surface-container-lowest text-center font-headline font-bold text-2xl text-on-surface rounded-lg border-none focus:ring-0 focus:bg-surface-container-highest transition-colors shadow-sm" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="-" type="text"/>
+<!-- Input 2 -->
+<input aria-label="Digit 2" class="w-12 h-14 md:w-14 md:h-16 bg-surface-container-lowest text-center font-headline font-bold text-2xl text-on-surface rounded-lg border-none focus:ring-0 focus:bg-surface-container-highest transition-colors shadow-sm" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="-" type="text"/>
+<!-- Input 3 -->
+<input aria-label="Digit 3" class="w-12 h-14 md:w-14 md:h-16 bg-surface-container-lowest text-center font-headline font-bold text-2xl text-on-surface rounded-lg border-none focus:ring-0 focus:bg-surface-container-highest transition-colors shadow-sm" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="-" type="text"/>
+<!-- Input 4 -->
+<input aria-label="Digit 4" class="w-12 h-14 md:w-14 md:h-16 bg-surface-container-lowest text-center font-headline font-bold text-2xl text-on-surface rounded-lg border-none focus:ring-0 focus:bg-surface-container-highest transition-colors shadow-sm" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="-" type="text"/>
+<!-- Input 5 -->
+<input aria-label="Digit 5" class="w-12 h-14 md:w-14 md:h-16 bg-surface-container-lowest text-center font-headline font-bold text-2xl text-on-surface rounded-lg border-none focus:ring-0 focus:bg-surface-container-highest transition-colors shadow-sm" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="-" type="text"/>
+<!-- Input 6 -->
+<input aria-label="Digit 6" class="w-12 h-14 md:w-14 md:h-16 bg-surface-container-lowest text-center font-headline font-bold text-2xl text-on-surface rounded-lg border-none focus:ring-0 focus:bg-surface-container-highest transition-colors shadow-sm" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="-" type="text"/>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-4 pt-4">
+<button class="w-full btn-gradient text-on-primary font-headline font-bold text-sm py-4 rounded-full shadow-[0_8px_16px_-4px_rgba(156,63,0,0.3)] hover:shadow-[0_12px_20px_-4px_rgba(156,63,0,0.4)] transition-all active:scale-[0.98]" type="submit">
+                            Verify
+                        </button>
+<button class="w-full text-primary font-body font-semibold text-sm py-3 rounded-full hover:bg-surface-container-high transition-colors" type="button">
+                            Resend code
+                        </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Back Link -->
+<div class="mt-8 flex justify-center">
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors font-body text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+                Back to Login
+            </a>
+</div>
+</main>
+</body></html>

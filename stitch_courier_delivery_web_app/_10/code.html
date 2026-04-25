@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Courier - Mobile Login</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#eba60f",
+                        "on-tertiary": "#fff1df",
+                        "surface-container-high": "#dfe3e6",
+                        "on-secondary-fixed": "#373f54",
+                        "primary-container": "#ff7a2f",
+                        "on-secondary-container": "#4a5167",
+                        "surface-container-low": "#eef1f3",
+                        "on-primary-fixed-variant": "#4f1c00",
+                        "inverse-primary": "#fe6b00",
+                        "tertiary-fixed": "#fbb423",
+                        "tertiary-container": "#fbb423",
+                        "on-primary-fixed": "#000000",
+                        "inverse-surface": "#0b0f10",
+                        "on-surface-variant": "#595c5e",
+                        "background": "#f5f7f9",
+                        "error-dim": "#b92902",
+                        "on-tertiary-fixed": "#372400",
+                        "error-container": "#f95630",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#d9dde0",
+                        "on-secondary": "#f0f2ff",
+                        "surface-container-highest": "#d9dde0",
+                        "error": "#b02500",
+                        "on-tertiary-container": "#523700",
+                        "outline": "#747779",
+                        "on-background": "#2c2f31",
+                        "tertiary-dim": "#6b4900",
+                        "secondary-container": "#dae2fd",
+                        "on-error": "#ffefec",
+                        "primary-dim": "#893600",
+                        "primary": "#9c3f00",
+                        "secondary-fixed": "#dae2fd",
+                        "secondary-dim": "#484f65",
+                        "on-primary-container": "#401500",
+                        "primary-fixed": "#ff7a2f",
+                        "on-surface": "#2c2f31",
+                        "on-error-container": "#520c00",
+                        "surface-tint": "#9c3f00",
+                        "inverse-on-surface": "#9a9d9f",
+                        "surface-container": "#e5e9eb",
+                        "primary-fixed-dim": "#f66700",
+                        "on-tertiary-fixed-variant": "#5e4000",
+                        "on-secondary-fixed-variant": "#535b71",
+                        "secondary": "#535b71",
+                        "surface-bright": "#f5f7f9",
+                        "secondary-fixed-dim": "#ccd4ee",
+                        "outline-variant": "#abadaf",
+                        "surface": "#f5f7f9",
+                        "tertiary": "#7a5400",
+                        "on-primary": "#fff0ea",
+                        "surface-dim": "#d0d5d8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container/30 selection:text-primary">
+<!-- Screen Container: Mobile focused layout -->
+<main class="min-h-[884px] w-full max-w-md mx-auto flex flex-col relative overflow-hidden bg-surface shadow-2xl md:my-8 md:min-h-[850px] md:h-[850px] md:rounded-[2.5rem] md:border-[8px] md:border-surface-container-highest">
+<!-- Ambient Background Kinetic Elements -->
+<div class="absolute top-[-15%] right-[-20%] w-[120%] h-[50%] bg-gradient-to-br from-primary-container/10 to-transparent rounded-full blur-[80px] pointer-events-none transform -rotate-12"></div>
+<!-- Top Section: Visual Hook & Branding -->
+<header class="pt-12 pb-6 px-8 flex-none relative z-10 flex flex-col justify-end min-h-[265px]">
+<!-- Brand Logotype -->
+<div class="font-headline font-black tracking-tighter text-primary uppercase text-2xl mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-[1.75rem]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+                COURIER
+            </div>
+<!-- Editorial Image Hook -->
+<div class="w-full h-32 rounded-xl overflow-hidden relative shadow-[0_30px_50px_-15px_rgba(44,47,49,0.12)] bg-surface-container-highest">
+<img class="w-full h-full object-cover mix-blend-luminosity opacity-80 contrast-125" data-alt="abstract close-up of premium textured cardboard packaging materials overlapping with sharp cinematic shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqj2uwfUnwc0HsggVdlQz3-yLW-QX10zhcFAxHDd_pdcYHqy3mZj-27u0MgLaWiTpg-Y0qYz0sFIidWupFwYUYXEx8jG2d5Jc7Z2z8jvAFqn7AE-nZNUet6l91yDSBi7oNcDCQfRG5E-4I539hYoFn48rZDo8xO9LQGO__aApefYwnJV1eBGR1HQejtgGbxF-WQ38jU4gX1mmnn4dwH9dCLv5yaCOJB8qI_rZoiI3x1aPruf_noRhM4-czP0krYpOP_WBZAslcqPA"/>
+<!-- Tonal overlay to push image back -->
+<div class="absolute inset-0 bg-surface/40 mix-blend-overlay"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+</div>
+</header>
+<!-- Bottom Sheet Form Canvas (Nesting Principle: Lowest on base Surface) -->
+<section class="bg-surface-container-lowest flex-1 rounded-t-[2.5rem] shadow-[0_-20px_60px_-15px_rgba(44,47,49,0.06)] px-8 py-10 relative z-20 flex flex-col">
+<!-- Typographic Hierarchy Anchor -->
+<div class="mb-10">
+<h1 class="font-headline text-[3rem] leading-[1.1] font-extrabold text-on-surface mb-3 tracking-[-0.03em]">Welcome<br/>Back.</h1>
+<p class="font-body text-[0.9375rem] text-on-surface-variant max-w-[250px]">Access your personalized high-priority logistics dashboard.</p>
+</div>
+<!-- Input Fields Area (No lines rule applied) -->
+<form class="flex flex-col gap-6" onsubmit="event.preventDefault();">
+<!-- Email / Phone Input -->
+<div class="group">
+<label class="block text-[0.6875rem] font-label font-bold uppercase tracking-[0.05em] text-on-surface-variant mb-2 group-focus-within:text-primary transition-colors" for="identifier">Email or Phone</label>
+<div class="relative">
+<!-- Tonal background shift for input field instead of border -->
+<input class="w-full bg-surface-container-low text-on-surface rounded-xl px-5 py-4 text-[1rem] font-medium focus:bg-surface-container-highest focus:ring-0 focus:outline-none border-0 transition-all duration-200 placeholder:text-on-surface-variant/40 placeholder:font-normal" id="identifier" placeholder="Enter tracking ID or email" type="text"/>
+</div>
+</div>
+<!-- Password Input -->
+<div class="group">
+<div class="flex justify-between items-end mb-2">
+<label class="block text-[0.6875rem] font-label font-bold uppercase tracking-[0.05em] text-on-surface-variant group-focus-within:text-primary transition-colors" for="password">Security Key</label>
+<a class="text-[0.8125rem] font-label font-semibold text-primary hover:text-primary-container transition-colors tracking-tight" href="#">Forgot Password?</a>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface rounded-xl px-5 py-4 text-[1rem] font-medium focus:bg-surface-container-highest focus:ring-0 focus:outline-none border-0 transition-all duration-200 placeholder:text-on-surface-variant/40 placeholder:tracking-widest pr-14" id="password" placeholder="••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors rounded-full hover:bg-surface-variant/50" type="button">
+<span class="material-symbols-outlined text-[1.25rem]">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Primary CTA (Gradient & Pill shape) -->
+<div class="mt-8">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold text-[1.0625rem] tracking-wide py-[1.125rem] rounded-full shadow-[0_12px_24px_-8px_rgba(156,63,0,0.35)] hover:shadow-[0_16px_32px_-8px_rgba(156,63,0,0.45)] active:scale-[0.98] transition-all duration-300 ease-out flex items-center justify-center gap-2 group" type="submit">
+                        Sign In
+                        <span class="material-symbols-outlined text-[1.25rem] group-hover:translate-x-1 transition-transform duration-300" data-weight="fill" style="font-variation-settings: 'FILL' 1;">arrow_right_alt</span>
+</button>
+</div>
+</form>
+<!-- Footer / Secondary Action -->
+<div class="mt-auto pt-10 pb-4 text-center">
+<p class="text-[0.875rem] font-body text-on-surface-variant">
+                    New to the network? 
+                    <a class="text-primary font-semibold hover:text-primary-container transition-colors ml-1" href="#">Request Account</a>
+</p>
+</div>
+</section>
+</main>
+</body></html>
